@@ -1,2 +1,2 @@
-* Components
-    * [AjaxListSetView](AjaxListSetView)
+Components
+* [AjaxListSetView](AjaxListSetView)
