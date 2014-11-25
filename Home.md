@@ -3,7 +3,7 @@
 `pm-wicket-utils` is a library with Wicket components, behaviours and some other stuff and this wiki describes each in detail.
 
 ## Components
-* [com.premiumminds.webapp.wicket.repeaters.AjaxListSetView]()
+* [com.premiumminds.webapp.wicket.repeaters.AjaxListSetView](AjaxListSetView)
 
 ## Using SNAPSHOT version
 Add the following maven dependency to your project `pom.xml`:
