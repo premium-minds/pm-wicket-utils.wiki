@@ -5,6 +5,9 @@
 ## Components
 * [com.premiumminds.webapp.wicket.repeaters.AjaxListSetView](AjaxListSetView)
 
+## Documentation (SNAPSHOT)
+- [Javadoc](http://premium-minds.github.io/pm-wicket-utils/apidocs/)
+
 ## Using SNAPSHOT version
 Add the following maven dependency to your project `pom.xml`:
 
