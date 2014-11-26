@@ -37,3 +37,22 @@ The major difference with this component, is that it supports really well Ajax r
 * **loss of data that was not submitted yet.**
    - If you have FormComponents on each row and you only add an element to the end of the list, using a ListView, your textfields, checkboxes, etc will be restored to their server state.
    - Many people to overcome this problem, attach a OnChangeAjaxBehavior, so for every change, each component submits it's data to the server (not good).
+
+You can still send the whole list in the Ajax request if you put it inside a container, for example:
+
+```java
+WebMarkupContainer container = new WebMarkupContainer("container");
+container.add(view);
+...
+target.add(container)
+```
+
+## Limitations
+
+* all elements should be comparable
+
+If you use LoadableDetachableModel with data from a database, for example, you should override equals to compare by _id_
+
+* placeholder `bodyTag`
+
+The component needs to create this placeholder between each item and his parent. It can be a `div`, `span`, `tbody`, etc.
