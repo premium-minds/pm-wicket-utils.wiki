@@ -18,3 +18,16 @@ Add the following maven dependency to your project `pom.xml`:
    <version>2.5-SNAPSHOT</version>
 </dependency>
 ```
+and you need to add this, as well:
+```xml
+<repositories>
+  <repository>
+     <id>premiumminds-nexus-snapshots</id>
+     <name>premiumminds-nexus-snapshots</name>
+     <url>https://oss.sonatype.org/content/repositories/snapshots </url>
+     <snapshots>
+        <enabled>true</enabled>
+     </snapshots>
+   </repository>
+</repositories>
+```
