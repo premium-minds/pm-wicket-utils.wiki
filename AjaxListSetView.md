@@ -2,6 +2,8 @@
 
 An AjaxListSetView is a repeater that makes it easy to display/work with [ListOrderedSets](https://commons.apache.org/proper/commons-collections/apidocs/org/apache/commons/collections4/set/ListOrderedSet.html) (collection with unique values, but with List order). This repeater is great when you have [FormComponents](http://ci.apache.org/projects/wicket/apidocs/6.x/org/apache/wicket/markup/html/form/FormComponent.html) for each row and want to change the list through AJAX, because only new elements of the list are created in the DOM, the rest is just reordered.
 
+**You can see a demo [here](http://pm-wicket-utils-demo.premium-minds.com/).**
+
 ## How to use
 
 Example using with a table:
