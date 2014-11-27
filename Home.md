@@ -15,7 +15,7 @@ Add the following maven dependency to your project `pom.xml`:
 <dependency>
    <groupId>com.premiumminds</groupId>
    <artifactId>pm-wicket-utils</artifactId>
-   <version>2.5-SNAPSHOT</version>
+   <version>2.6-SNAPSHOT</version>
 </dependency>
 ```
 and you need to add this, as well:
