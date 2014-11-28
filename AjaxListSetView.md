@@ -37,7 +37,7 @@ The major difference with this component, is that it supports really well Ajax r
    - For a collection with 1000 elements, adding an element was an ajax request with ~50KB.
    - Using a ListView the request was ~800KB.
 * **loss of data that was not submitted yet.**
-   - If you have FormComponents on each row and you only add an element to the end of the list, using a ListView, your textfields, checkboxes, etc will be restored to their server state. Even if you use setReuseItems, you still have this problem.
+   - If you have FormComponents on each row and you only add an element to the end of the list, using a ListView, your textfields, checkboxes, etc will be restored to their server state. Even if you use `setReuseItems`, you still have this problem.
    - Many people to overcome this problem, attach a [OnChangeAjaxBehavior](http://ci.apache.org/projects/wicket/apidocs/6.x/org/apache/wicket/ajax/form/OnChangeAjaxBehavior.html), so for every change, each component submits it's data to the server (not good).
 
 You can still send the whole list in the Ajax request if you put it inside a container, for example:
