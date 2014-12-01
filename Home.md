@@ -4,6 +4,7 @@
 
 ## Components
 * [com.premiumminds.webapp.wicket.repeaters.AjaxListSetView](AjaxListSetView)
+* [com.premiumminds.webapp.wicket.validators.PortugueseNIFValidator](PortugueseNIFValidator)
 
 ## Documentation (SNAPSHOT)
 - [Javadoc](http://premium-minds.github.io/pm-wicket-utils/apidocs/)
