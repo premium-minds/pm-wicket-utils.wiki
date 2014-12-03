@@ -1,6 +1,6 @@
 # PortugueseNIFValidator
 
-PortugueseNIFValidator is a custom Wicket validator that checks if the input is a valid NIF/ NIPC. According to the Portuguese law, a NIF/NIPC must be a unique 9 digits long number, starting with {1,2,5,6,8,9} which complies with the mod11 algorithm.
+PortugueseNIFValidator is a custom Wicket validator that checks if the input is a valid NIF/ NIPC. According to the Portuguese law, a NIF/NIPC must be a unique 9 digits long number, starting with {1,2,5,6,8,9} which complies with the mod11 algorithm ([Wikipedia](http://pt.wikipedia.org/wiki/N%C3%BAmero_de_identifica%C3%A7%C3%A3o_fiscal#Valida.C3.A7.C3.A3o)). 
 
 
 ## How to use
