@@ -66,3 +66,4 @@ public abstract class AppBaseDrawer extends AbstractDrawer {
 }
 
 ```
+Note that the data-dismiss element on the back button is important to make the button invoke the javascript that ultimately calls the AJAX behaviour on the server which causes the drawer to be closed.
