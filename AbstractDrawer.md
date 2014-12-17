@@ -31,11 +31,6 @@ Projects may also implement their own intermediate abstract classes if they want
                             <wicket:message key="submit" />
                         </button>
                     </div>
-                    <div class="inline">
-                        <button class="btn-flat back" data-dismiss="modal-drawer" aria-hidden="true">
-                            <wicket:container wicket:id="back">back</wicket:container>
-                        </button>
-                    </div>
                 </div>
             </div>
             <div wicket:id="content"></div>
