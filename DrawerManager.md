@@ -29,7 +29,6 @@ public class MyPage extends WebPage {
             private static final long serialVersionUID = 1L;
             @Override
             protected void onEvent(AjaxRequestTarget target) {
-                final int id = item.getModelObject().getUserId();
                 manager().push(new MyDrawer(), target);
             }
         });
