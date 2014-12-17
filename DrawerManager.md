@@ -22,7 +22,9 @@ public class MyPage extends WebPage implements IAjaxIndicatorAware {
 
     @Override protected void onInitialize() {
         add(manager);
-        Label myLabel = new Label("Open Drawer");
+
+...
+
         myLabel.add(new AjaxEventBehavior("onclick") {
             private static final long serialVersionUID = 1L;
             @Override
