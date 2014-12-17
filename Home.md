@@ -14,7 +14,6 @@
 * [com.premiumminds.webapp.wicket.validators](Validators Package)
 
 ## Components
-* [com.premiumminds.webapp.wicket.repeaters.AjaxListSetView](AjaxListSetView)
 * [com.premiumminds.webapp.wicket.validators.PortugueseNIFValidator](PortugueseNIFValidator)
 
 ## Documentation (SNAPSHOT)
