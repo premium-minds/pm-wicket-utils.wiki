@@ -11,27 +11,15 @@ Projects may also implement their own intermediate abstract classes if they want
 ```html
 
 <wicket:panel>
-    <div class="modal-dialog modalCustom-dialog">
-        <div class="modalCustom-content modal-content modal-scroll/">
-            <button class="btn-flat back inline-input form-padding spinner" data-dismiss="modal-drawer" aria-hidden="true">
-                <i class="fa fa-long-arrow-left"></i>
-                <span><wicket:container wicket:id="back">back</wicket:container></span>
-            </button>
-            <div class="row-fluid head">
-                <wicket:container wicket:id="title"></wicket:container>
-                <div class="separator-line"></div>
-                <wicket:container wicket:id="subtitle"></wicket:container>
-                <div class="modal-top-right-button">
-                    <div class="inline">
-                        <button class="btn-flat submit" wicket:id="submit">
-                            <wicket:message key="submit" />
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div wicket:id="content"></div>
-        </div>
-    </div>
+    <button data-dismiss="modal-drawer" aria-hidden="true">
+        <span><wicket:container wicket:id="back">back</wicket:container></span>
+    </button>
+    <wicket:container wicket:id="title"></wicket:container>
+    <wicket:container wicket:id="subtitle"></wicket:container>
+    <button class="btn-flat submit" wicket:id="submit">
+        <wicket:message key="submit" />
+    </button>
+    <div wicket:id="content"></div>
 </wicket:panel>
 
 ```
