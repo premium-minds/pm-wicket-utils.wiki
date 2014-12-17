@@ -22,9 +22,7 @@ public class MyPage extends WebPage {
 
     @Override protected void onInitialize() {
         add(manager);
-
 ...
-
         myLabel.add(new AjaxEventBehavior("onclick") {
             private static final long serialVersionUID = 1L;
             @Override
