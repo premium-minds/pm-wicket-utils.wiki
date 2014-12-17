@@ -9,17 +9,15 @@ The DrawerManager is a component that manages stacks of modal drawers that deriv
 Using the DrawerManager is as simple as adding it to the page, then invoking its API:
 
 ```html
-<div wicket:id="drawerbaseid"></div>
+<div wicket:id="drawermgr"></div>
 ```
 
 ```java
 public class MyPage extends WebPage implements IAjaxIndicatorAware {
-    public static final String DRAWER_BASE_ID = "drawerbaseid";
-
     private DrawerManager manager;
 
     public MyPage() {
-        manager = new DrawerManager(DRAWER_BASE_ID);
+        manager = new DrawerManager("drawermgr");
     }
 
     @Override protected void onInitialize() {
