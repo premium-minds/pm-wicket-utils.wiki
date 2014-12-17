@@ -47,6 +47,10 @@ public abstract class Drawer extends AbstractDrawer {
 		return getString("title", getDefaultModel(), "");
 	}
 
+	private String getSubtitle() {
+		return getString("subtitle", getDefaultModel(), "");
+	}
+
 	/*
 	 * Override me to add a submit 
 	 */
@@ -54,15 +58,11 @@ public abstract class Drawer extends AbstractDrawer {
 		return new EmptyPanel(string).setVisible(false);
 	}
 	
-	public abstract Panel getContent(String id);
-	
 	private String getClose() {
 		return getString("back", getDefaultModel(), "BACK");
 	}
-
-	private String getSubtitle() {
-		return getString("subtitle", getDefaultModel(), "");
-	}
+	
+	public abstract Panel getContent(String id);
 }
 
 ```
