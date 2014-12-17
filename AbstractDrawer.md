@@ -26,7 +26,7 @@ Projects may also implement their own intermediate abstract classes if they want
 
 ```java
 
-public abstract class Drawer extends AbstractDrawer {
+public abstract class AppBaseDrawer extends AbstractDrawer {
 	private static final long serialVersionUID = 1L;
 	public static final String CONTENT_ID = "content";
 	public static final String SMALL_SIZE_CSS = "small-stack";
