@@ -18,13 +18,9 @@ Projects may also implement their own intermediate abstract classes if they want
                 <span><wicket:container wicket:id="back">back</wicket:container></span>
             </button>
             <div class="row-fluid head">
-                <legend>
-                    <wicket:container wicket:id="title"> </wicket:container>
-                </legend>
+                <wicket:container wicket:id="title"></wicket:container>
                 <div class="separator-line"></div>
-                <h5>
-                    <wicket:container wicket:id="subtitle"></wicket:container>
-                </h5>
+                <wicket:container wicket:id="subtitle"></wicket:container>
                 <div class="modal-top-right-button">
                     <div class="inline">
                         <button class="btn-flat submit" wicket:id="submit">
