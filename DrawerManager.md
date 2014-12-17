@@ -13,7 +13,7 @@ Using the DrawerManager is as simple as adding it to the page, then invoking its
 ```
 
 ```java
-public class MyPage extends WebPage implements IAjaxIndicatorAware {
+public class MyPage extends WebPage {
     private DrawerManager manager;
 
     public MyPage() {
