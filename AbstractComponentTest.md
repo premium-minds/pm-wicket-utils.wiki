@@ -71,6 +71,7 @@ public void testMessagesCaught() {
 	getTester().assertLabel(p.label.getPageRelativePath(), "Message!");
 }
 ```
-Notes:
+##Notes:
+
 1. Attempting to call getTarget before calling startTest results in a TestNotStartedException.
 2. The object returned by getTarget is guaranteed not to be null. However, if the two-argument form of startTest is called, with a false second argument, the object returned will not be used by the component and is essentially inert.
