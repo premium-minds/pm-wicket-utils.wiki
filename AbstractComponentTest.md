@@ -54,7 +54,7 @@ public void testCloseDrawerEvent() {
 	assertTrue(d.getOnCloseCalled());
 }
 ```
-Creating the mock AJAX request target is optional, as it may be necessary to invoke the component through a real  target object. The two-argument form of startTest takes a boolean argument which controls the creation of the mock target, as shown in the following example, from the same test suite:
+Creating the mock AJAX request target is optional, as it may be necessary to invoke the component through a real  target object. The two-argument form of startTest takes a boolean argument which controls the creation of the mock target, as shown in the following example, from the unit tests for com.premiumminds.webapp.wicket.AjaxComponentFeedbackPanel:
 
 ```java
 @Test
