@@ -6,13 +6,13 @@ AbstractComponentTest is the base class from which unit tests for wicket compone
 
 The basic structure of a component test is as follows:
 1. Instantiate and initialize the component to test and any support objects
-2. Invoke startTest with the instantiated component to test
-3. Call getTarget to get a reference to the mocked AJAX request target
-4. Call any expected AJAX methods
-5. Call replayAll to set the mock to replay mode
-6. Call the methods to test on the component
-7. Call verifyAll to check the list of AJAX calls made by the component
-8. Call any additional asserts
+1. Invoke startTest with the instantiated component to test
+1. Call getTarget to get a reference to the mocked AJAX request target
+1. Call any expected AJAX methods
+1. Call replayAll to set the mock to replay mode
+1. Call the methods to test on the component
+1. Call verifyAll to check the list of AJAX calls made by the component
+1. Call any additional asserts
 
 Here's an example from the unit tests for [com.premiumminds.webapp.wicket.drawer.DrawerManager](DrawerManager):
 
