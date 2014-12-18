@@ -5,6 +5,7 @@ AbstractComponentTest is the base class from which unit tests for wicket compone
 ## How to use
 
 The basic structure of a component test is as follows:
+
 1. Instantiate and initialize the component to test and any support objects
 2. Invoke startTest with the instantiated component to test
 3. Call getTarget to get a reference to the mocked AJAX request target
