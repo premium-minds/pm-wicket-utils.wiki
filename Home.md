@@ -13,9 +13,6 @@
 * [com.premiumminds.webapp.wicket.testing](Testing Package)
 * [com.premiumminds.webapp.wicket.validators](Validators Package)
 
-## Components
-* [com.premiumminds.webapp.wicket.validators.PortugueseNIFValidator](PortugueseNIFValidator)
-
 ## Documentation (SNAPSHOT)
 - [Javadoc](http://premium-minds.github.io/pm-wicket-utils/apidocs/)
 
