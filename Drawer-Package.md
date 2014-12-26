@@ -7,3 +7,9 @@ This package contains classes that implement stackable modal drawers.
 ## Components
 * [com.premiumminds.webapp.wicket.drawer.DrawerManager](DrawerManager)
 * [com.premiumminds.webapp.wicket.drawer.AbstractDrawer](AbstractDrawer)
+
+## How it works
+
+There's a blog post explaining how this is achieved with wicket:
+
+http://blog.premium-minds.com/how-to-create-content-drawers-on-wicket/
