@@ -3,6 +3,7 @@
 `pm-wicket-utils` is a library with Wicket components, behaviours and some other stuff and this wiki describes each in detail.
 
 ## Packages
+* [com.premiumminds.webapp.wicket.bootstrap](Bootstrap Package)
 * [com.premiumminds.webapp.wicket.drawer](Drawer Package)
 * [com.premiumminds.webapp.wicket.repeaters](Repeaters Package)
 * [com.premiumminds.webapp.wicket.testing](Testing Package)
