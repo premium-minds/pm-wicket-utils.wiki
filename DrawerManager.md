@@ -2,7 +2,7 @@
 
 The DrawerManager is a component that manages stacks of modal drawers that derive from [AbstractDrawer](AbstractDrawer).
 
-**You can see a demo here.**
+**You can see a demo [here](http://pm-wicket-utils-demo.premium-minds.com/drawer).**
 
 ## How to use
 
@@ -18,16 +18,12 @@ public class MyPage extends WebPage {
 
     public MyPage() {
         manager = new DrawerManager("drawermgr");
-    }
-
-    @Override protected void onInitialize() {
         add(manager);
 ...
-        myLabel.add(new AjaxEventBehavior("onclick") {
-            private static final long serialVersionUID = 1L;
+        add(new AjaxLink<Void>("link") {
             @Override
-            protected void onEvent(AjaxRequestTarget target) {
-                manager().push(new MyDrawer(), target);
+            protected void onClick(AjaxRequestTarget target) {
+                manager.push(new MyDrawer(), target);
             }
         });
     }
