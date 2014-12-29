@@ -7,7 +7,7 @@ This feedback message filter matches messages that are matched by **at least one
 The filters to be composed can be provided in the constructor:
 
 ```java
-IFeedbackMessageFilter filter = new CompositeOrMessageFilter(
+IFeedbackMessageFilter filter = new OrMessageFilter(
      new ComponentFeedbackMessageFilter(someComponent),
      new ComponentFeedbackMessageFilter(someOtherComponent)
 );
