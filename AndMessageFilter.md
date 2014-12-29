@@ -20,3 +20,8 @@ IFeedbackMessageFilter filter = new AndMessageFilter()
     .add(new ComponentFeedbackMessageFilter(someComponent))
     .add(new ComponentFeedbackMessageFilter(someOtherComponent));
 ```
+
+
+## See also
+
+[OrMessageFilter](OrMessageFilter)
