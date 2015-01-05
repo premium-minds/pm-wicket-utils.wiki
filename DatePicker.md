@@ -2,12 +2,15 @@
 
 This component creates an input field for a date.
 
-## How to use
+## Example
 
 The html code:
 
 ```html
-    bla bla
+    <div class="date" data-date-autoclose="true" data-date-clear-btn="true" wicket:id="inputDate">
+        <span class="add-on"></span>
+        <input wicket:id="inputTextField" type="text"/>
+    </div>
 ```
 
 The java code:
