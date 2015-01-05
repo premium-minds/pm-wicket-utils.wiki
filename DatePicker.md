@@ -22,6 +22,8 @@ The java code:
     add(input)
 ```
 
+This initializes the date picker with today's date. 
+
 ## Customization
 
 The code
