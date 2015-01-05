@@ -1,6 +1,6 @@
 # Date Picker
 
-This component creates an input field for a date.
+This component creates an input field for a date. It uses this javascript library: [https://github.com/eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker)
 
 ## Example
 
@@ -38,6 +38,6 @@ Read the date in the model:
     data-date-clear-btn="true"
 ```
 
-* See the bootstrap documentation for other options:
+* See the bootstrap datepicker documentation for other options:
 
 http://bootstrap-datepicker.readthedocs.org/en/release/options.html
