@@ -6,4 +6,4 @@ If you don't know what bootstrap is, you should check this: http://getbootstrap.
 
 ## Components
 * [com.premiumminds.webapp.wicket.bootstrap.BootstrapPaginator](BootstrapPaginator)
-* [com.premiumminds.webapp.wicket.bootstrap.DatePicker](DatePicker)
+* [com.premiumminds.webapp.wicket.bootstrap.BootstrapDatepicker](DatePicker)
