@@ -4,6 +4,8 @@ This component creates an input field for a date.
 
 ## Example
 
+In this example we create a datepicker initialized with today's date.
+
 The html code:
 
 ```html
@@ -21,8 +23,6 @@ The java code:
     begin.add(new DateTextField("inputTextField", Model.of(DateTime.now())));
     add(input)
 ```
-
-This initializes the date picker with today's date. 
 
 ## Customization
 
