@@ -39,4 +39,5 @@ Read the date in the model:
 ```
 
 * See the bootstrap documentation for other options:
+
 http://bootstrap-datepicker.readthedocs.org/en/release/options.html
