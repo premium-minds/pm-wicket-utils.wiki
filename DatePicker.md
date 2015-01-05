@@ -20,7 +20,7 @@ The java code:
 
 ```java
     BootstrapDatepicker input = new BootstrapDatepicker("inputDate");
-    begin.add(new DateTextField("inputTextField", Model.of(DateTime.now())));
+    input.add(new DateTextField("inputTextField", Model.of(DateTime.now())));
     add(input)
 ```
 
