@@ -1,4 +1,4 @@
-# Date Picker
+# BootstrapDatepicker
 
 This component creates an input field for a date. It uses this javascript library: [https://github.com/eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker)
 
