@@ -24,6 +24,12 @@ The java code:
     add(input)
 ```
 
+And to read the field:
+
+```java
+    input.getModel().getObject()
+```
+
 ## Customization
 
 * Add a clear button
