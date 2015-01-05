@@ -37,3 +37,6 @@ Read the date in the model:
 ```html
     data-date-clear-btn="true"
 ```
+
+* See the bootstrap documentation for other options:
+http://bootstrap-datepicker.readthedocs.org/en/release/options.html
