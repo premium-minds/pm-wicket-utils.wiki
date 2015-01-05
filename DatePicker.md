@@ -24,7 +24,7 @@ The java code:
     add(input)
 ```
 
-And to read the field:
+Read the date in the model:
 
 ```java
     input.getModel().getObject()
