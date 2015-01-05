@@ -1,6 +1,8 @@
 # BootstrapDatepicker
 
-This component creates an input field for a date. It uses this javascript library: [https://github.com/eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker)
+This component creates a date picker for an input field (it needs to be a `DateTextField`). It supports internationalization out of the box, the locale included on the page is the Wicket session locale.
+
+The javascript library we used for this component is: [https://github.com/eternicode/bootstrap-datepicker](https://github.com/eternicode/bootstrap-datepicker)
 
 ## Example
 
