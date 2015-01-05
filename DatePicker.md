@@ -26,9 +26,8 @@ The java code:
 
 ## Customization
 
-The code
+* Add a clear button
 
 ```html
     data-date-clear-btn="true"
 ```
-adds a clear button.
