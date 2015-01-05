@@ -17,6 +17,8 @@ The html code:
 The java code:
 
 ```java
+    final BootstrapDatepicker begin = new BootstrapDatepicker("beginDate");
+    begin.add(new DateTextField("beginTextField", Model.of(DateTime.now().minusMonths(6).toDate())));
     bla bla
 ```
 
