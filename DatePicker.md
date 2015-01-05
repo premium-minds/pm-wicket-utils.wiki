@@ -17,11 +17,16 @@ The html code:
 The java code:
 
 ```java
-    final BootstrapDatepicker begin = new BootstrapDatepicker("beginDate");
-    begin.add(new DateTextField("beginTextField", Model.of(DateTime.now().minusMonths(6).toDate())));
-    bla bla
+    BootstrapDatepicker input = new BootstrapDatepicker("inputDate");
+    begin.add(new DateTextField("inputTextField", Model.of(DateTime.now())));
+    add(input)
 ```
 
 ## Customization
 
-It's a bare component. :D
+The code
+
+```html
+    data-date-clear-btn="true"
+```
+adds a clear button.
