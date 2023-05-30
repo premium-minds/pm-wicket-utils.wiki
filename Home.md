@@ -19,7 +19,7 @@ Add the following maven dependency to your project `pom.xml`:
 <dependency>
    <groupId>com.premiumminds</groupId>
    <artifactId>pm-wicket-utils</artifactId>
-   <version>2.7-SNAPSHOT</version>
+   <version>4.5-SNAPSHOT</version>
 </dependency>
 ```
 and you need to add this, as well:
@@ -28,7 +28,7 @@ and you need to add this, as well:
   <repository>
      <id>premiumminds-nexus-snapshots</id>
      <name>premiumminds-nexus-snapshots</name>
-     <url>https://oss.sonatype.org/content/repositories/snapshots </url>
+     <url>https://oss.sonatype.org/content/repositories/snapshots</url>
      <snapshots>
         <enabled>true</enabled>
      </snapshots>
