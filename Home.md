@@ -4,10 +4,10 @@
 
 ## Packages
 * [com.premiumminds.webapp.wicket.bootstrap](Bootstrap-Package)
-* [com.premiumminds.webapp.wicket.drawer](Drawer Package)
-* [com.premiumminds.webapp.wicket.repeaters](Repeaters Package)
-* [com.premiumminds.webapp.wicket.testing](Testing Package)
-* [com.premiumminds.webapp.wicket.validators](Validators Package)
+* [com.premiumminds.webapp.wicket.drawer](Drawer-Package)
+* [com.premiumminds.webapp.wicket.repeaters](Repeaters-Package)
+* [com.premiumminds.webapp.wicket.testing](Testing-Package)
+* [com.premiumminds.webapp.wicket.validators](Validators-Package)
 
 ## Documentation (SNAPSHOT)
 - [Javadoc](http://premium-minds.github.io/pm-wicket-utils/apidocs/)
