@@ -1,9 +1,7 @@
 ## [Home](Home)
 ### Packages
 - [top](Top Package)
-- [behaviours](Behaviours-Package)
 - [bootstrap](Bootstrap-Package)
-- [datepicker](Datepicker-Package)
 - [drawer](Drawer-Package)
 - [persistence](Persistence-Package)
 - [repeaters](Repeaters-Package)
